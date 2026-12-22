@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "doc2md"
+version = "1.0.0"
+description = "Converts PDF, DOCX, PPTX and HTML into clean Markdown for LLMs"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Mir Mueez Akhtar" }]
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["markdown", "pdf", "docx", "pptx", "llm"]
+
+[project.optional-dependencies]
+pdf = ["pypdf>=5"]
+dev = ["pytest>=7", "pypdf>=5"]
+
+[project.scripts]
+doc2md = "doc2md.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/mirmueezakhtar/doc2md"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"*" = ["*.json", "*.txt", "*.tsv", "*.html"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
