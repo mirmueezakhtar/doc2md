@@ -4,7 +4,7 @@
 
 Turns PDF, Word, PowerPoint and HTML files into clean Markdown, ready to paste into an LLM or put into a RAG index. Headings, lists, tables, links and code blocks stay. Page numbers, repeated headers, menus and hidden text go.
 
-I made it for my lecture slides: a folder of `.pptx` and `.pdf` files becomes a folder of small text files I can search and ask questions about.
+It is handy for lecture slides: a folder of `.pptx` and `.pdf` files becomes a folder of small text files you can search and ask questions about.
 
 ## Install
 
