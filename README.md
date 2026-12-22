@@ -23,11 +23,11 @@ doc2md lectures/ -o notes/         # whole folder, subfolders too
 ```
 
 ```
-$ doc2md lectures -o notes
-   1,341 tokens  notes/chapter1.pdf.md
-      32 tokens  notes/syllabus.docx.md
-      14 tokens  notes/week1.pptx.md
-   1,387 tokens in 3 file(s)
+$ doc2md dd -o out
+     986 tokens  out/long.pdf.md
+      35 tokens  out/r.docx.md
+      13 tokens  out/r.pptx.md
+   1,034 tokens in 3 file(s)
 ```
 
 The token number is an estimate that helps you see what fits into a context window.
